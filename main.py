@@ -9,8 +9,8 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.metrics import make_scorer, f1_score
 from sklearn.metrics import confusion_matrix, classification_report
-from exploracao import explorar_dados
-from casos_dificeis import casos_dificeis_model
+from src.exploracao import explorar_dados
+from src.casos_dificeis import casos_dificeis_model
 
 stopwords = [
     "a", "o", "as", "os",
