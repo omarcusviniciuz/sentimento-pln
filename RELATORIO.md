@@ -27,7 +27,7 @@ Deixei elas o mais limpas possiveis para não ter anomalias, deixei tudo minuscu
 ## 2. BoW vs. TF-IDF
 *Compare as quatro configurações levando em conta o desvio padrão. As diferenças são relevantes? Qual você escolheu e com base em quê? Explique a diferença conceitual entre as duas representações.*
 
-O BoW conta quantas vezes cada palavra aparece na frase. Toda palavra tem o mesmo peso ja o TF-IDF conta também, mas diminui o peso de palavras que aparecem em quase todas as frases e aumenta o das raras, escolhi a  C por que teve o maior f1 médio, e o possivel motivo do TD-iDF não ganhar são as frases curtas 
+ escolhi a  C por que teve o maior f1 médio, e o possivel motivo do TD-iDF não ganhar são as frases curtas 
 
 ## 3. Avaliação no teste
 *Mostre a matriz de confusão e interprete precisão, recall e F1 de cada classe. Para uma loja, qual erro é mais grave: classificar uma reclamação como elogio ou o contrário? Por que a acurácia é menos enganosa aqui do que no exemplo de fraude da Aula 8?*
