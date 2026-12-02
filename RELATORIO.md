@@ -27,17 +27,19 @@ Deixei elas o mais limpas possiveis para não ter anomalias, deixei tudo minuscu
 ## 2. BoW vs. TF-IDF
 *Compare as quatro configurações levando em conta o desvio padrão. As diferenças são relevantes? Qual você escolheu e com base em quê? Explique a diferença conceitual entre as duas representações.*
 
-
+O BoW conta quantas vezes cada palavra aparece na frase. Toda palavra tem o mesmo peso ja o TF-IDF conta também, mas diminui o peso de palavras que aparecem em quase todas as frases e aumenta o das raras, escolhi a  C por que teve o maior f1 médio, e o possivel motivo do TD-iDF não ganhar são as frases curtas 
 
 ## 3. Avaliação no teste
 *Mostre a matriz de confusão e interprete precisão, recall e F1 de cada classe. Para uma loja, qual erro é mais grave: classificar uma reclamação como elogio ou o contrário? Por que a acurácia é menos enganosa aqui do que no exemplo de fraude da Aula 8?*
 
-evitei usando frases de validações e testes
+ matriz: 26 / 7 / 3 / 29;
+ recall negativo 0,79: ele deixou passar 7 reclamações como elogio;
+esse é o pior erro para a loja (a reclamação some);
 
 ## 4. Validação cruzada vs. divisão única
 *Por que a validação cruzada é mais confiável do que um único conjunto de teste para comparar configurações? Por que a escolha não pode ser feita olhando o teste? O que seria vazamento de dados neste trabalho e como você o evitou?*
 
-
+por que com a divisão depende da sorte de quais palavras caem,  e com 5 a sorte se equilibra, ele não espia o pedaço que vai testar 
 
 ## 5. Análise de erros e palavras influentes
 *Escolha 3 textos de `erros.csv` e explique por que o modelo pode ter errado. Observe as 10 palavras mais influentes de cada classe: há alguma que não carrega sentimento por si só (ex.: palavra funcional ou de domínio)? O que isso diz sobre o que o modelo realmente aprendeu?*
