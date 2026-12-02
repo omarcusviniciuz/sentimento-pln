@@ -9,7 +9,7 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.metrics import make_scorer, f1_score
 from sklearn.metrics import confusion_matrix, classification_report
-
+from exploracao import explorar_dados
 
 stopwords = [
     "a", "o", "as", "os",
@@ -30,7 +30,8 @@ def tratar_texto(texto, remover_stopwords=True):
 
 
 df = pd.read_csv("data/Avaliacoes.csv")
-
+os.makedirs("resultados", exist_ok=True)
+explorar_dados(df)
 
 docs = df["texto"].fillna("").tolist()
 y = df["sentimento"]
@@ -121,7 +122,6 @@ melhor_config = tabela_cv.loc[
 print("\nMelhor configuração:")
 print(melhor_config)
 
-os.makedirs("resultados", exist_ok=True)
 
 tabela_cv.to_csv(
     "resultados/comparacao.csv",

@@ -1,0 +1,17 @@
+Número de avaliações: 260
+Distribuição de sentimentos:
+sentimento
+negativo    130
+positivo    130
+Média de Palavras:
+sentimento
+negativo    7.707692
+positivo    7.700000
+exemplo de avaliações positivas:
+- Adorei o aplicativo, show
+- Adorei o atendimento, nota máxima para a equipe
+- Ficou lindo na sala, combinou perfeitamente com os móveis
+exemplo de avaliações negativas:
+- Detestei o fone, ruim, nunca mais compro
+- A embalagem não é excelente
+- Cheguei animado, mas me arrependi, tudo estava sujo
