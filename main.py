@@ -10,10 +10,11 @@ from sklearn.pipeline import Pipeline
 from sklearn.metrics import make_scorer, f1_score
 from sklearn.metrics import confusion_matrix, classification_report
 from exploracao import explorar_dados
+from casos_dificeis import casos_dificeis_model
 
 stopwords = [
     "a", "o", "as", "os",
-    "um", "uma", "uns", "umas",
+    "um", "uma", "uns", "umas", 
     "de", "do", "da", "dos", "das",
     "em", "no", "na", "nos", "nas",
     "para", "por", "com",
@@ -251,3 +252,4 @@ print("\nPalavras influentes:")
 print(influentes_df.to_string(index=False))
 
 print("\nArquivos salvos na pasta resultados!")
+casos_dificeis_model(modelo_final)

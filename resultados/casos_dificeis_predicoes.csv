@@ -1,0 +1,14 @@
+texto,tipo,esperado,previsto,prob_positivo
+Não gostei nada do atendimento,negação,negativo,negativo,0.267
+"Não é ruim, gostei bastante",negação,positivo,positivo,0.672
+"Não tenho nada a reclamar, tudo perfeito",negação,positivo,negativo,0.465
+"Sem defeitos, funciona direitinho",negação,positivo,negativo,0.453
+"Que ótimo, o produto chegou quebrado",ironia,negativo,positivo,0.801
+"Maravilha, mais uma vez a entrega atrasou",ironia,negativo,negativo,0.46
+"Parabéns pela eficiência, só esperei duas semanas e nada",ironia,negativo,negativo,0.391
+"O produto é bom, mas a entrega foi péssima",misto,misto,positivo,0.801
+"Gostei do preço, mas o atendimento deixou a desejar",misto,misto,positivo,0.868
+"Foi mais ou menos, esperava mais",expressão,negativo,negativo,0.256
+Chegou ontem,neutro,neutro,negativo,0.496
+"Produto muito bom, recomendo",controle,positivo,positivo,0.825
+"Péssimo, não compro mais",controle,negativo,negativo,0.05
